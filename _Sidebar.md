@@ -21,4 +21,4 @@
   * [コマンド知識](https://github.com/TUSBAD/TUSBAD_Prototype/wiki/%E3%81%93%E3%82%8C%E3%81%A0%E3%81%91%E3%81%AF%E7%9F%A5%E3%81%A3%E3%81%A6%E3%81%8A%E3%81%93%E3%81%86%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E7%9F%A5%E8%AD%98)
   * [コマンドTier](https://github.com/TUSBAD/TUSBAD_Prototype/wiki/%E3%83%9E%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89tierList)
 * その他
-  * [メモ用]()
+  * [メモ用](https://github.com/TUSBAD/TUSBRemixAD/wiki/%E3%83%A1%E3%83%A2%E7%94%A8)
