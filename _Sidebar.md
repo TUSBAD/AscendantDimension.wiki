@@ -47,6 +47,5 @@
 <details>
   <summary>メモ</summary>
 
-* その他
   * [[メモ用]]
 </details>
